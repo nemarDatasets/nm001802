@@ -1,0 +1,2 @@
+1.0.0	2026-12-26
+	- Initial BIDS release of 39 continuous BrainVision recordings from Harvard Dataverse 10.7910/DVN/XHANW7, version 2.3. Includes channel types, trigger tables and NeuralReport QC.

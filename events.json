@@ -1,0 +1,11 @@
+{
+  "trial_type": {
+    "Description": "BrainVision marker class."
+  },
+  "value": {
+    "Description": "Numeric part of the BrainVision S stimulus code, without interpretation."
+  },
+  "sample": {
+    "Description": "Zero-based sample index from the start of this recording."
+  }
+}

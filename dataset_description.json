@@ -1,0 +1,26 @@
+{
+  "Name": "EEG data of modified flanker and mental rotation task",
+  "Authors": [
+    "Sven Hoffmann",
+    "Michael Falkenstein"
+  ],
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/XHANW7",
+      "URL": "https://doi.org/10.7910/DVN/XHANW7",
+      "Version": "2.3"
+    }
+  ],
+  "EthicsApprovals": [
+    "The local ethics committee of the Leibniz Research Centre for Working Environment and Human Factors approved the study."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7910/DVN/XHANW7",
+    "https://doi.org/10.1002/hbm.20937",
+    "https://doi.org/10.1371/journal.pone.0152864"
+  ]
+}

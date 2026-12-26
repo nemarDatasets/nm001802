@@ -1,0 +1,15 @@
+{
+  "TaskName": "rotation",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "QuickAmp",
+  "SamplingFrequency": 500,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGChannelCount": 59,
+  "EOGChannelCount": 4,
+  "MiscChannelCount": 2,
+  "RecordingType": "continuous",
+  "RecordingDuration": 2339.26
+}

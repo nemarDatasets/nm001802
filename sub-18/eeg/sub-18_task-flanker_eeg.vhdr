@@ -1,0 +1,87 @@
+Brain Vision Data Exchange Header File Version 1.0
+; Data created by the Vision Recorder
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-18_task-flanker_eeg.eeg
+MarkerFile=sub-18_task-flanker_eeg.vmrk
+DataFormat=BINARY
+; Data orientation: MULTIPLEXED=ch1,pt1, ch2,pt1 ...
+DataOrientation=MULTIPLEXED
+NumberOfChannels=65
+; Sampling interval in microseconds
+SamplingInterval=2000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+; Each entry: Ch<Channel number>=<Name>,<Reference channel name>,
+; <Resolution in "Unit">,<Unit>, Future extensions..
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in channel names are coded as "\1".
+Ch1=Fpz,,0.0715,µV
+Ch2=Fp1,,0.0715,µV
+Ch3=Fp2,,0.0715,µV
+Ch4=AFz,,0.0715,µV
+Ch5=AF7,,0.0715,µV
+Ch6=AF3,,0.0715,µV
+Ch7=AF4,,0.0715,µV
+Ch8=AF8,,0.0715,µV
+Ch9=Fz,,0.0715,µV
+Ch10=F7,,0.0715,µV
+Ch11=F3,,0.0715,µV
+Ch12=F4,,0.0715,µV
+Ch13=F8,,0.0715,µV
+Ch14=FCz,,0.0715,µV
+Ch15=FT7,,0.0715,µV
+Ch16=FC5,,0.0715,µV
+Ch17=FC3,,0.0715,µV
+Ch18=FC1,,0.0715,µV
+Ch19=FC2,,0.0715,µV
+Ch20=FC4,,0.0715,µV
+Ch21=FC6,,0.0715,µV
+Ch22=FT8,,0.0715,µV
+Ch23=T7,,0.0715,µV
+Ch24=C5,,0.0715,µV
+Ch25=C3,,0.0715,µV
+Ch26=Cz,,0.0715,µV
+Ch27=C1,,0.0715,µV
+Ch28=C2,,0.0715,µV
+Ch29=C4,,0.0715,µV
+Ch30=C6,,0.0715,µV
+Ch31=T8,,0.0715,µV
+Ch32=TP7,,0.0715,µV
+Ch33=TP8,,0.0715,µV
+Ch34=CPz,,0.0715,µV
+Ch35=CP5,,0.0715,µV
+Ch36=CP3,,0.0715,µV
+Ch37=CP1,,0.0715,µV
+Ch38=CP2,,0.0715,µV
+Ch39=CP4,,0.0715,µV
+Ch40=CP6,,0.0715,µV
+Ch41=Pz,,0.0715,µV
+Ch42=P7,,0.0715,µV
+Ch43=P3,,0.0715,µV
+Ch44=P1,,0.0715,µV
+Ch45=P2,,0.0715,µV
+Ch46=P4,,0.0715,µV
+Ch47=P8,,0.0715,µV
+Ch48=POz,,0.0715,µV
+Ch49=PO9,,0.0715,µV
+Ch50=PO7,,0.0715,µV
+Ch51=PO3,,0.0715,µV
+Ch52=PO4,,0.0715,µV
+Ch53=PO8,,0.0715,µV
+Ch54=PO10,,0.0715,µV
+Ch55=Oz,,0.0715,µV
+Ch56=O1,,0.0715,µV
+Ch57=O2,,0.0715,µV
+Ch58=M1,,0.0715,µV
+Ch59=M2,,0.0715,µV
+Ch60=SO2,,0.0715,µV
+Ch61=IO2,,0.0715,µV
+Ch62=LO1,,0.0715,µV
+Ch63=LO2,,0.0715,µV
+Ch64=KraftL,,1.43,µV
+Ch65=KraftR,,1.43,µV
