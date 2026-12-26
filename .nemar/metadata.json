@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sven Hoffmann": {
+      "orcid": "0000-0002-4521-8332",
+      "affiliations": [
+        {
+          "name": "German Sport University Cologne"
+        }
+      ]
+    },
+    "Michael Falkenstein": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/XHANW7",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1002/hbm.20937",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0152864",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001802",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001802",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG data of modified flanker and mental rotation task",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG recordings from 20 participants performing a modified flanker task and a mental rotation task. The dataset includes 39 continuous BrainVision recordings totaling about 24.5 hours at 500 Hz, with stimulus markers and channel tables. It supports research on response correctness and online response control across different task sets.",
+  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz. The headers list 65 signals per recording: 59 scalp and mastoid EEG channels, four eye channels and two auxiliary channels. Continuous signals were converted to BIDS without offline re-referencing, filtering or resampling, and stimulus markers were preserved in the events tables.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "flanker task"
+    },
+    {
+      "term": "mental rotation"
+    },
+    {
+      "term": "error processing"
+    },
+    {
+      "term": "response monitoring"
+    }
+  ],
+  "source_hash": "fdbab71c29280d66c5c3c79a673427e86a8e80f66292e08b7fa35b26f26ad961"
+}
