@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG data of modified flanker and mental rotation task",
+  "description": "Raw continuous EEG recordings from 20 participants performing a modified flanker task and a mental rotation task, comprising 39 BrainVision recordings (about 24.5 hours at 500 Hz). Nineteen participants completed both tasks, allowing within-participant comparison of response-related brain activity across task sets. Recordings include scalp and mastoid EEG, four EOG channels, and two auxiliary force channels, with stimulus markers provided in event tables.",
+  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz, with 65 signals per recording (59 scalp and mastoid EEG channels, four eye channels, and two auxiliary channels). The conversion to BIDS preserved the continuous signal without re-referencing, filtering, or resampling. Stimulus markers were converted into events tables.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Sven Hoffmann": {
       "orcid": "0000-0002-4521-8332",
@@ -12,6 +17,28 @@
     },
     "Michael Falkenstein": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "flanker task"
+    },
+    {
+      "term": "mental rotation"
+    },
+    {
+      "term": "error processing"
+    },
+    {
+      "term": "response correctness"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/XHANW7",
@@ -39,14 +66,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG data of modified flanker and mental rotation task",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "36 B (1 files)"
   ],
@@ -59,24 +83,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw EEG recordings from 20 participants performing a modified flanker task and a mental rotation task. The dataset includes 39 continuous BrainVision recordings totaling about 24.5 hours at 500 Hz, with stimulus markers and channel tables. It supports research on response correctness and online response control across different task sets.",
-  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz. The headers list 65 signals per recording: 59 scalp and mastoid EEG channels, four eye channels and two auxiliary channels. Continuous signals were converted to BIDS without offline re-referencing, filtering or resampling, and stimulus markers were preserved in the events tables.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "flanker task"
-    },
-    {
-      "term": "mental rotation"
-    },
-    {
-      "term": "error processing"
-    },
-    {
-      "term": "response monitoring"
-    }
-  ],
-  "source_hash": "fdbab71c29280d66c5c3c79a673427e86a8e80f66292e08b7fa35b26f26ad961"
+  "source_hash": "b2386a8bbfe90db459bc3ed1c305dc412c33a475ce1e01c24df4268451954b75"
 }
