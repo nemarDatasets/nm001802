@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data of modified flanker and mental rotation task",
-  "description": "Raw continuous EEG recordings from 20 participants performing a modified flanker task and a mental rotation task, comprising 39 BrainVision recordings (about 24.5 hours at 500 Hz). Nineteen participants completed both tasks, allowing within-participant comparison of response-related brain activity across task sets. Recordings include scalp and mastoid EEG, four EOG channels, and two auxiliary force channels, with stimulus markers provided in event tables.",
-  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz, with 65 signals per recording (59 scalp and mastoid EEG channels, four eye channels, and two auxiliary channels). The conversion to BIDS preserved the continuous signal without re-referencing, filtering, or resampling. Stimulus markers were converted into events tables.",
+  "description": "Raw continuous EEG recordings from 20 participants performing a modified flanker task and a mental rotation task, totaling about 24.5 hours sampled at 500 Hz. The dataset comprises 39 BrainVision recordings with 59 scalp and mastoid EEG channels, four EOG channels and two auxiliary channels. It supports analyses of response correctness and online response control across different task sets.",
+  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz, with 65 signals per recording. The BrainVision files were converted to BIDS without offline re-referencing, filtering or resampling. Stimulus markers were preserved in the events tables.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,7 +31,7 @@
       "term": "error processing"
     },
     {
-      "term": "response correctness"
+      "term": "response monitoring"
     },
     {
       "term": "Electroencephalography",
@@ -72,7 +72,7 @@
     "eeg"
   ],
   "sizes": [
-    "36 B (1 files)"
+    "10.68 GB (40 files)"
   ],
   "formats": [
     ".eeg",
@@ -83,5 +83,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "b2386a8bbfe90db459bc3ed1c305dc412c33a475ce1e01c24df4268451954b75"
+  "source_hash": "b1f84447116573d84b2ce5857e2bece78c2089da8afb9dcba6d319abbc695225"
 }
