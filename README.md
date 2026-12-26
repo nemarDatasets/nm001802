@@ -24,3 +24,11 @@ Plewan et al. (2016), Methods, report written informed consent and state “The 
 
 - [Plewan et al. (2016), Classifying Response Correctness across Different Task Sets](https://doi.org/10.1371/journal.pone.0152864)
 - [Hoffmann and Falkenstein (2010), Independent component analysis of erroneous and correct responses suggests online response control](https://doi.org/10.1002/hbm.20937)
+
+## Directory Layout
+
+Data follow standard BIDS organization: each participant folder `sub-<label>/eeg/` contains the EEG recording files alongside `*_eeg.json`, `*_channels.tsv`, and event sidecars. Root-level files include `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README.md`. Quality-control summary outputs are stored under `derivatives/neuralreport/`.
+
+## Auxiliary Channels
+
+Alongside scalp `EEG` channels, recordings include auxiliary `EOG` (electrooculography) channels listed in `*_channels.tsv`.
