@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001802-blue)](https://doi.org/10.82901/nemar.nm001802)
+
 # EEG data of modified flanker and mental rotation task
 
 This raw EEG dataset contains 39 continuous BrainVision recordings from 20 participants performing a modified flanker task and a mental rotation task. The recordings total 24.507 hours at 500 Hz.
