@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data of modified flanker and mental rotation task",
-  "description": "Raw EEG recordings from 20 participants performing a modified flanker task and a mental rotation task, totalling about 24.5 hours of continuous BrainVision data sampled at 500 Hz. The BIDS conversion includes 39 recordings with 59 scalp and mastoid EEG channels, four EOG channels and two auxiliary channels, plus stimulus markers. The data support research on response correctness and error-related brain activity across different task sets.",
-  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz, with 65 signals per recording including scalp EEG, four eye channels and two auxiliary channels. The conversion preserves the continuous signal without offline re-referencing, filtering or resampling, and the events tables hold stimulus markers with time and sample information.",
+  "description": "Raw continuous EEG recordings from 20 participants performing a modified flanker task and a mental rotation task, comprising 39 BrainVision recordings (about 24.5 hours at 500 Hz). Nineteen participants completed both tasks, allowing within-participant comparison of response correctness across task sets. The dataset is a BIDS conversion of a Harvard Dataverse deposit.",
+  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz. Each recording has 65 signals: 59 scalp and mastoid EEG channels, four EOG channels, and two auxiliary channels. The continuous signals were preserved without offline re-referencing, filtering or resampling. Stimulus markers were converted to BIDS events tables.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,10 +28,10 @@
       "term": "mental rotation"
     },
     {
-      "term": "response correctness"
+      "term": "error processing"
     },
     {
-      "term": "error processing"
+      "term": "response correctness"
     },
     {
       "term": "Electroencephalography",
@@ -83,5 +83,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "00e6a952b39b1eecb48b5fb1f2e713c59638691b1fc7ea299a20f6389c418152"
+  "source_hash": "751b28877fc1e10aa5fa7ba2ee7d9d5efb7116231644dfd1e6cd9fda7427d29f"
 }
