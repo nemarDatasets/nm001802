@@ -1,3 +1,6 @@
+1.0.11	2026-12-27
+  - Marked four EEG channels without signal bad: CP2 in both recordings of sub-05 and T7 in both recordings of sub-12. README names them. No recording changed.
+
 1.0.10	2026-12-26
   - Upload all 39 annexed BrainVision .eeg signal binaries to NEMAR S3 archive.
 

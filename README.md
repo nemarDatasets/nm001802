@@ -32,3 +32,7 @@ Data follow standard BIDS organization: each participant folder `sub-<label>/eeg
 ## Auxiliary Channels
 
 Alongside scalp `EEG` channels, recordings include auxiliary `EOG` (electrooculography) channels listed in `*_channels.tsv`.
+
+## Channels without signal
+
+Two participants each have one EEG channel that is zero throughout both recordings: `CP2` in `sub-05` and `T7` in `sub-12`. These four channels are marked `bad` in `*_channels.tsv`. The other channels in these four tables have the status `n/a`, because they were not rated.
