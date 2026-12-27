@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data of modified flanker and mental rotation task",
-  "description": "Raw continuous EEG recordings from 20 participants performing a modified flanker task and a mental rotation task, totaling about 24.5 hours sampled at 500 Hz. The dataset comprises 39 BrainVision recordings with 59 scalp and mastoid EEG channels, four EOG channels and two auxiliary channels. It supports analyses of response correctness and online response control across different task sets.",
-  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz, with 65 signals per recording. The BrainVision files were converted to BIDS without offline re-referencing, filtering or resampling. Stimulus markers were preserved in the events tables.",
+  "description": "Raw EEG recordings from 20 participants performing a modified flanker task and a mental rotation task, totalling about 24.5 hours of continuous BrainVision data sampled at 500 Hz. The BIDS conversion includes 39 recordings with 59 scalp and mastoid EEG channels, four EOG channels and two auxiliary channels, plus stimulus markers. The data support research on response correctness and error-related brain activity across different task sets.",
+  "methods_description": "EEG was recorded with a Brain Products QuickAmp system at 500 Hz, with 65 signals per recording including scalp EEG, four eye channels and two auxiliary channels. The conversion preserves the continuous signal without offline re-referencing, filtering or resampling, and the events tables hold stimulus markers with time and sample information.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,10 +28,10 @@
       "term": "mental rotation"
     },
     {
-      "term": "error processing"
+      "term": "response correctness"
     },
     {
-      "term": "response monitoring"
+      "term": "error processing"
     },
     {
       "term": "Electroencephalography",
@@ -83,5 +83,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "b1f84447116573d84b2ce5857e2bece78c2089da8afb9dcba6d319abbc695225"
+  "source_hash": "00e6a952b39b1eecb48b5fb1f2e713c59638691b1fc7ea299a20f6389c418152"
 }
